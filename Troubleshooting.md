@@ -4,6 +4,7 @@ This page provides troubleshooting information for common issues with Tusk.  If 
 Tusk exists for Chrome and Firefox.  If you have a problem with chrome, try firefox.  If you have a problem with firefox, try chrome.  If you find that something works in one place and not the other, **please open an issue**.
 
 ## Error: InvalidKey
+
 This error happens when your password is not accepted.
 
 * Verify that you put in the right password (and optionally keyfile) by opening the database in KeePass or KeePassXC
@@ -12,7 +13,10 @@ This error happens when your password is not accepted.
 * Create a new copy of your database with a different keyfile, or no keyfile.  If this works, open an issue and tell me what sort of file your non-working keyfile is.  If it is XML, please paste an exact text copy of your keyfile without the sensitive data parts in the github issue.
 * If you can create a new sample database with keyfile that produces the bug, upload the sample database, keyfile, and password to a github issue.  This is the **BEST** way to help me debug issues.
 
+**Tusk's Argon2 implementation may be out of date, I'm looking into this**.
+
 ## No databases found in Google Drive / Dropbox / OneDrive
+
 * Make sure the file extension is `.kdbx`
 * Create a copy of your database and store it in the cloud provider.
 * Reauthorize the provider.
