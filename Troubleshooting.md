@@ -1,11 +1,11 @@
 This page provides troubleshooting information for common issues with Tusk.  If you open an issue for one of the following topics without troubleshooting, don't expect much of a response.
 
-## General troubleshooting tips
+# General troubleshooting tips
 
 * **Try a different browser**: Tusk exists for Chrome and Firefox.  If you have a problem with chrome, try Firefox.  If you have a problem with firefox, try chrome.  If you find that something works in one place and not the other, **please open an issue**.
 * **Try to uninstall and reinstall**: This performs a full reset.
 
-## `Error: InvalidKey`
+# `Error: InvalidKey`
 
 This error happens when your master key is not accepted. **Tusk's Argon2 implementation may be out of date, I'm looking into this now**.
 
@@ -15,7 +15,7 @@ This error happens when your master key is not accepted. **Tusk's Argon2 impleme
 * Create a new copy of your database with a different keyfile, or no keyfile.  If this works, open an issue and tell me what sort of file your non-working keyfile is.  If it is XML, please paste an exact text copy of your keyfile without the sensitive data parts in the github issue.
 * If you can create a new sample database with keyfile that produces the bug, upload the sample database, keyfile, and password to a github issue.  This is the **BEST** way to help me debug issues.
 
-## Google Drive Issues
+# Google Drive Issues
 
 Are you having problems with Google Drive?  Try this first.
 
@@ -41,7 +41,7 @@ During normal usage, you may see a page that looks like this:
 
 **Disclaimer** This solution doesn't always work.  There appear to be other problems lurking in the shadows that cause your token to become revoked.
 
-## No databases found in Dropbox
+# Dropbox Issues
 
 * Make sure the file extension is `.kdbx`
 * Reauthorize the provider.
