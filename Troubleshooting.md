@@ -20,9 +20,10 @@ This error happens when your master key is not accepted.
 ## Google Drive Issues
 
 * **Important: Reauthorize Google Drive**
-  * Go to https://myaccount.google.com/connections and click `Delete all connections you have with Keepass Tusk`
+  * Go to https://myaccount.google.com/connections
+  * Click `Delete all connections you have with Keepass Tusk`
+  * Re-authorize Google Drive with Tusk on the `Manage Databases` page
 * Make sure the file extension is `.kdbx`
-* Re-authorize Google Drive with Tusk
 * **Firefox only**: You must allow a popup on Firefox after you click `Choose database file`.  Sometimes, you might need to allow the popup and then click `Choose database file` again
 
 ## Google Drive: Constant Reauthorization
