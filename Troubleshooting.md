@@ -19,6 +19,8 @@ This error happens when your master key is not accepted.
 
 ## Google Drive Issues
 
+Are you having problems with Google Drive?  Try this first.
+
 * **Important: Reauthorize Google Drive**
   * Go to https://myaccount.google.com/connections
   * Click `Delete all connections you have with Keepass Tusk`
