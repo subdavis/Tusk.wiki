@@ -1,11 +1,13 @@
-This page provides troubleshooting information for common issues with Tusk.  If you open an issue for one of the following topics without troubleshooting, don't expect much of a response.n 
+This page provides troubleshooting information for common issues with Tusk.  If you open an issue for one of the following topics without troubleshooting, don't expect much of a response.
 
-## Every issue:
-Tusk exists for Chrome and Firefox.  If you have a problem with chrome, try firefox.  If you have a problem with firefox, try chrome.  If you find that something works in one place and not the other, **please open an issue**.
+## General troubleshooting tips
 
-## Error: InvalidKey
+* **Try a different browser**: Tusk exists for Chrome and Firefox.  If you have a problem with chrome, try Firefox.  If you have a problem with firefox, try chrome.  If you find that something works in one place and not the other, **please open an issue**.
+* **Try to uninstall and reinstall**: This performs a full reset.
 
-This error happens when your password is not accepted.
+## `Error: InvalidKey`
+
+This error happens when your master key is not accepted.
 
 * Verify that you put in the right password (and optionally keyfile) by opening the database in KeePass or KeePassXC
 * Verify that your database works on https://app.keeweb.info - we use the same crypto engine, and if it doesn't work there, it won't work in Tusk.  If it won't open there, it might be a bug with keeweb/kdbxweb
@@ -15,15 +17,13 @@ This error happens when your password is not accepted.
 
 **Tusk's Argon2 implementation may be out of date, I'm looking into this**.
 
-## No databases found in Google Drive / Dropbox / OneDrive
+## Google Drive Issues
 
+* **Important: Reauthorize Google Drive**
+  * Go to https://myaccount.google.com/connections and click `Delete all connections you have with Keepass Tusk`
 * Make sure the file extension is `.kdbx`
-* Create a copy of your database and store it in the cloud provider.
-* Reauthorize the provider.
-  * For google drive, remove authorization at https://myaccount.google.com/permissions
-  * For Dropbox, remove authorization at https://www.dropbox.com/account/connected_apps
-* Re-authorize and see if it comes up.
-* For dropbox, try a shared link instead.
+* Re-authorize Google Drive with Tusk
+* **Firefox only**: You must allow a popup on Firefox after you click `Choose database file`.  Sometimes, you might need to allow the popup and then click `Choose database file` again
 
 ## Google Drive: Constant Reauthorization
 
@@ -39,3 +39,11 @@ During normal usage, you may see a page that looks like this:
 2. With your Tusk Google account now at the top of the list, add the others back as non-primary.
 
 **Disclaimer** This solution doesn't always work.  There appear to be other problems lurking in the shadows that cause your token to become revoked.
+
+## No databases found in Dropbox
+
+* Make sure the file extension is `.kdbx`
+* Reauthorize the provider.
+  * For Dropbox, remove authorization at https://www.dropbox.com/account/connected_apps
+* Re-authorize and see if it comes up.
+* For dropbox, try a shared link instead.
