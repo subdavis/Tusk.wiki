@@ -2,8 +2,8 @@ This page provides troubleshooting information for common issues with Tusk.  If 
 
 # General troubleshooting tips
 
-* **Try a different browser**: Tusk exists for Chrome and Firefox.  If you have a problem with chrome, try Firefox.  If you have a problem with firefox, try chrome.  If you find that something works in one place and not the other, **please open an issue**.
 * **Try to uninstall and reinstall**: This performs a full reset.
+* **Try a different browser**: Tusk exists for Chrome and Firefox.  If you have a problem with chrome, try Firefox.  If you have a problem with firefox, try chrome.  If you find that something works in one place and not the other, **please open an issue**.
 
 # `Error: InvalidKey`
 
