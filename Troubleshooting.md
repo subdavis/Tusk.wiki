@@ -24,9 +24,12 @@ Are you having problems with Google Drive?  Try this first.
   * Click `Delete all connections you have with Keepass Tusk`
   * Re-authorize Google Drive with Tusk on the `Manage Databases` page
 
-<img width="500" alt="Remove Google Drive Auth" src="https://github.com/user-attachments/assets/9bfef099-5493-45bb-b0c4-5d88b328a148">
+If either of these pages says anything other than "See, edit, create, and delete only the specific Google Drive files you use with this app" or has more than 1 permission, you **must** do this reauthorization.
 
-If this page says anything other than "See, edit, create, and delete only the specific Google Drive files you use with this app" or has more than 1 permission, you **must** do this reauthorization.
+Access page | Details page
+-----|-----
+<img width="500" alt="Remove Google Drive Auth" src="https://github.com/user-attachments/assets/9bfef099-5493-45bb-b0c4-5d88b328a148"> | <img width="500" alt="Screenshot 2024-08-12 at 11 25 59 AM" src="https://github.com/user-attachments/assets/78d2f4a5-2447-4ea8-8f97-bbeeeb0adc47">
+
 
 * Make sure the file extension is `.kdbx`
 * **Firefox only**: You must allow a popup on Firefox after you click `Choose database file`.  Sometimes, you might need to allow the popup and then click `Choose database file` again
