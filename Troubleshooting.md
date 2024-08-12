@@ -28,18 +28,18 @@ Are you having problems with Google Drive?  Try this first.
 
 ## Google Drive: Constant Reauthorization
 
-During normal usage, you may see a page that looks like this:
-
-![Reauthorize](https://i.imgur.com/0gsNXbw.png)
+During normal usage, Google Drive may lose its authorization and ask you to reauthorize.
 
 **The Problem**: You have more than 1 account enabled in your browser, and the account used for accessing Google Drive is not the primary account.  When your access token expires (this happens at regular intervals), the browser attempts to refresh it in the background.  It automatically chooses the primary account on your browser for the refresh, which is the wrong account for the file you need, so the request fails and this screen is presented.
 
-**The solution**: Make the Google account you need for tusk your primary account.  The primary account is the one at the top of the list [on Google's Account Page](https://accounts.google.com/AccountChooser).
+**The new solution**: Use [profiles](https://lifehacker.com/work/all-the-different-chrome-profiles-you-need) in chrome rather than signing into multiple accounts under one profile.
+
+**The older solution**: Make the Google account you need for tusk your primary account.  The primary account is the one at the top of the list [on Google's Account Page](https://accounts.google.com/AccountChooser).
 
 1. Remove all accounts except for the one Tusk needs on the [Google Logout Page](https://accounts.google.com/logout)
 2. With your Tusk Google account now at the top of the list, add the others back as non-primary.
 
-**Disclaimer** This solution doesn't always work.  There appear to be other problems lurking in the shadows that cause your token to become revoked.
+**Disclaimer** This solution doesn't always work.  There appear to be other problems lurking in the shadows that cause your token to become revoked. If you have any insights about what might cause this, please open an issue.
 
 # Dropbox Issues
 
